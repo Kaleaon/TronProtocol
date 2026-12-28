@@ -242,4 +242,29 @@ Use the avatar plugin to import custom avatar models with NNR rendering support.
     <string name="inference_tier_cloud">CLOUD</string>
     <string name="inference_tier_fallback">FALLBACK</string>
     <string name="telemetry_empty">No inference data yet. Start a conversation to see metrics.</string>
+
+    <string name="inference_tier_indicator_content_description">Inference tier indicator</string>
+    <string name="inference_tier_indicator_dynamic_description">Inference tier: %1$s</string>
+    <string name="inference_quality_indicator_content_description">Inference quality indicator</string>
+    <string name="inference_quality_indicator_dynamic_description">Inference quality: %1$s</string>
+    <string name="emotion_coherence_indicator_content_description">Emotion coherence indicator</string>
+    <string name="emotion_coherence_indicator_dynamic_description">Emotion coherence: %1$s</string>
+    <string name="service_status_badge_content_description">Service startup status: %1$s</string>
+    <string name="service_status_running_label">Running</string>
+    <string name="service_status_degraded_label">Degraded</string>
+    <string name="service_status_blocked_label">Blocked</string>
+    <string name="service_status_deferred_label">Deferred</string>
+    <string name="emotion_coherence_coherent_label">Coherent</string>
+    <string name="emotion_coherence_mixed_label">Mixed</string>
+    <string name="emotion_coherence_drift_label">Drift</string>
+    <string name="inference_tier_cloud_label">Cloud</string>
+    <string name="inference_tier_local_label">Local</string>
+    <string name="inference_quality_good_label">Good</string>
+    <string name="inference_quality_degraded_label">Degraded</string>
+    <string name="inference_quality_poor_label">Poor</string>
+    <string name="btn_send_content_description">Send</string>
+
+    <!-- Theme -->
+    <string name="section_theme">Theme</string>
+    <string name="change_theme">Change theme</string>
 </resources>
